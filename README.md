@@ -8,8 +8,10 @@ Retry, timeout and fallback code is hard to test because making a dependency fai
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-fault-injector
+pip install "git+https://github.com/Trysac/u295-fault-injector"
 ```
 
 Import name: `fault_injector`.
